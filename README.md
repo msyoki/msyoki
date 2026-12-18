@@ -31,7 +31,7 @@ A multi-tenant e-signature platform that replaced paper approvals for client org
 
 `React` `Vite` `Material UI` `PDF.js` `pdf-lib` `Django REST Framework` `PostgreSQL` `Twilio` `Docker` `Nginx`
 
-[Live demo](https://dss.alignsys.tech)
+[Live demo](https://alignsys.tech)
 
 <img src="assets/dss-placed.png" alt="Digital Signing System: signature placed on a document" width="720" />
 
@@ -44,7 +44,7 @@ A web client and services that extend an established document management platfor
 
 `React` `Vite` `Material UI` `Django 5` `Django REST Framework` `PostgreSQL` `JWT` `Docker Compose` `M-Files`
 
-[Live demo](https://edms.alignsys.tech)
+[Live demo](https://alignsys.tech)
 
 <img src="assets/edms-dashboard.png" alt="Document management dashboard" width="720" />
 
