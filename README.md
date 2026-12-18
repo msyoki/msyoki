@@ -33,7 +33,7 @@ A multi-tenant e-signature platform that replaced paper approvals for client org
 
 [Live demo](https://dss.alignsys.tech)
 
-<img src="assets/dss-placed.jpg" alt="Digital Signing System: signature placed on a document" width="720" />
+<img src="assets/dss-placed.png" alt="Digital Signing System: signature placed on a document" width="720" />
 
 ### Enterprise Document Management
 A web client and services that extend an established document management platform for many organisations.
