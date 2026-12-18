@@ -46,7 +46,7 @@ A web client and services that extend an established document management platfor
 
 [Live demo](https://edms.alignsys.tech)
 
-<img src="assets/edms-dashboard.jpg" alt="Document management dashboard" width="720" />
+<img src="assets/edms-dashboard.png" alt="Document management dashboard" width="720" />
 
 ### Kiini Health: health management information system
 A modular HMIS for Kenyan health facilities: one product configured per facility, deployable as hosted software or on-premises. *(In development)*
