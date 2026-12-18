@@ -16,7 +16,7 @@ I build secure, reliable software that Kenyan businesses run on: e-signature and
 - **6+ years** building with Python, Django, FastAPI and React
 - **Consultant, Full-Stack Developer at Techedge Africa** since 2020: I build the company's Digital Signing System and work on its multi-tenant document management platform
 - **Delivered for 8 organisations**, including IGAD, the University of Nairobi, Java House Africa, CARGEN, EARE, Mhasibu SACCO, Banki Kuu SACCO and WAICARE, with on-site deployment and training in Djibouti
-- **Freelance** web apps, dashboards, payment integrations and WordPress sites for local businesses
+- **Freelance** web apps, dashboards, payment integrations and sites for local businesses
 
 ---
 
